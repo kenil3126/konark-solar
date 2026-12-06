@@ -7,11 +7,8 @@ export const nav = [
     children: [
       { label: "Electric Energy Storage", to: "/energy-storage/electric-energy-storage" },
       { label: "Industrial & Commercial", to: "/energy-storage/industrial-commercial" },
-      { label: "Communication Energy Storage", to: "/energy-storage/communication-energy-storage" },
       { label: "Data Center Energy Storage", to: "/energy-storage/data-center-energy-storage" },
-      { label: "Household Energy Storage", to: "/energy-storage/household-energy-storage" },
       { label: "Sodium Battery Energy Storage", to: "/energy-storage/sodium-battery-energy-storage" },
-      { label: "Consumer Battery Energy Storage", to: "https://en.cospowers.com/", external: true },
     ],
   },
   {

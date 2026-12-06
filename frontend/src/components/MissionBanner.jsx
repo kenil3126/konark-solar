@@ -5,21 +5,10 @@ export default function MissionBanner() {
     <section className="relative bg-forest pb-8 pt-16 text-paper sm:pb-10 sm:pt-20 lg:pb-12 lg:pt-24">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:gap-16 lg:px-8">
         <div className="relative mx-auto w-full max-w-xl">
-          <div
-            className="relative aspect-[4/3] bg-sun/75 p-1 shadow-[0_28px_70px_rgba(0,0,0,0.28)]"
-            style={{
-              borderRadius: "50% 50% 1.5rem 1.5rem / 34% 34% 1.5rem 1.5rem",
-            }}
-          />
-          <div
-            className="absolute inset-1 overflow-hidden"
-            style={{
-              borderRadius: "50% 50% 1.25rem 1.25rem / 34% 34% 1.25rem 1.25rem",
-            }}
-          >
+          <div className="aspect-[4/3] overflow-hidden">
             <img
-              src="/assets/mission-solar-engineers.png"
-              alt="Engineers reviewing a solar farm installation"
+              src="/assets/mission-solar-technician.png"
+              alt="Solar technician inspecting panels at a solar farm"
               className="h-full w-full object-cover object-center"
               loading="lazy"
             />

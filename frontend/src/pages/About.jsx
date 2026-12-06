@@ -12,7 +12,9 @@ export default function About() {
         eyebrow="Konark Energy"
         title="About Us"
         tone="light"
-        backgroundImage="/assets/hero-about-us-bg.png"
+        backgroundImage="/assets/hero-about-us-solar-farm.png"
+        greenTint
+        fullScreen
       />
 
       <AboutFlow />

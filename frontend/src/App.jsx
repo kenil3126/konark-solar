@@ -9,9 +9,7 @@ import SolarModules from "./pages/SolarModules";
 import EnergyStorage from "./pages/EnergyStorage";
 import ElectricEnergyStorage from "./pages/ElectricEnergyStorage";
 import IndustrialCommercial from "./pages/IndustrialCommercial";
-import CommunicationEnergyStorage from "./pages/CommunicationEnergyStorage";
 import DataCenterEnergyStorage from "./pages/DataCenterEnergyStorage";
-import HouseholdEnergyStorage from "./pages/HouseholdEnergyStorage";
 import SodiumBatteryEnergyStorage from "./pages/SodiumBatteryEnergyStorage";
 import NTypeSolarModules from "./pages/NTypeSolarModules";
 import PTypeSolarModules from "./pages/PTypeSolarModules";
@@ -36,9 +34,7 @@ function App() {
           <Route path="/energy-storage" element={<EnergyStorage />} />
           <Route path="/energy-storage/electric-energy-storage" element={<ElectricEnergyStorage />} />
           <Route path="/energy-storage/industrial-commercial" element={<IndustrialCommercial />} />
-          <Route path="/energy-storage/communication-energy-storage" element={<CommunicationEnergyStorage />} />
           <Route path="/energy-storage/data-center-energy-storage" element={<DataCenterEnergyStorage />} />
-          <Route path="/energy-storage/household-energy-storage" element={<HouseholdEnergyStorage />} />
           <Route path="/energy-storage/sodium-battery-energy-storage" element={<SodiumBatteryEnergyStorage />} />
           <Route path="/solar-modules/n-type" element={<NTypeSolarModules />} />
           <Route path="/solar-modules/p-type" element={<PTypeSolarModules />} />

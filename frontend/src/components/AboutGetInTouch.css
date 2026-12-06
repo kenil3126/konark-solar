@@ -28,28 +28,13 @@
 .gt-bg {
   position: absolute;
   inset: 0;
-  background: url("/assets/about-get-in-touch-bg.jpg") 50% 62% / cover;
-  transform: scale(1.04);
-  animation: gt-zoom 24s ease-in-out infinite alternate;
+  background: url("/assets/about-flow-solar-bess.jpg") center / cover;
 }
-@keyframes gt-zoom { to { transform: scale(1.14); } }
 
 .gt-ov {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(180deg, rgba(7, 56, 43, 0.9), rgba(7, 56, 43, 0.72)),
-    repeating-linear-gradient(135deg, transparent 0 22px, rgba(246, 164, 92, 0.05) 22px 23px);
-}
-.gt-glow {
-  position: absolute;
-  right: -120px;
-  bottom: -160px;
-  width: 520px;
-  height: 520px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(238, 130, 39, 0.38), transparent 65%);
-  pointer-events: none;
+  background: linear-gradient(90deg, rgba(7, 56, 43, 0.95), rgba(7, 56, 43, 0.85) 50%, rgba(7, 56, 43, 0.7));
 }
 
 /* Container matches the site (max-w-7xl + px-5 / px-8) so the text lines up with the page above */
@@ -150,25 +135,18 @@
 .gt-btn:focus-visible svg { stroke: var(--g); transform: translate(3px, -3px); }
 
 @media (min-width: 900px) {
-  .gt-ov {
-    background:
-      linear-gradient(90deg, rgba(7, 56, 43, 0.94) 0%, rgba(7, 56, 43, 0.72) 50%, rgba(7, 56, 43, 0.38) 100%),
-      repeating-linear-gradient(135deg, transparent 0 22px, rgba(246, 164, 92, 0.05) 22px 23px);
-  }
   .gt-in {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
+    flex-direction: column;
+    align-items: flex-start;
     gap: 48px;
     padding: 112px 32px 116px;
   }
   .gt-eye { font-size: 14px; }
-  .gt-btn { align-self: center; font-size: 18px; padding: 12px 12px 12px 36px; flex: none; }
+  .gt-btn { align-self: flex-start; font-size: 18px; padding: 12px 12px 12px 36px; flex: none; }
   .gt-ar { width: 52px; height: 52px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .gt-bg { animation: none; }
   .gt-btn,
   .gt-btn::before { transition: none; }
 }

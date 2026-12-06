@@ -7,7 +7,6 @@ export default function AboutGetInTouch() {
     <section className="gt" aria-labelledby="gt-t">
       <div className="gt-bg" aria-hidden="true" />
       <div className="gt-ov" aria-hidden="true" />
-      <div className="gt-glow" aria-hidden="true" />
 
       <motion.div
         className="gt-in"

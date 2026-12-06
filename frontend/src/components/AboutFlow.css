@@ -76,24 +76,13 @@
   position: relative;
   height: 420px;
   margin: 0 14px 24px;
-  filter: drop-shadow(0 18px 28px rgba(7, 56, 43, 0.2));
-}
-.ae-vis::before {
-  content: "";
-  position: absolute;
-  z-index: 0;
-  inset: -7px 7px 7px -7px;
-  border: 1px solid rgba(238, 130, 39, 0.65);
-  border-radius: 5rem 1.25rem 1.25rem;
-  pointer-events: none;
 }
 .ae-photo {
   position: absolute;
   z-index: 1;
   inset: 0;
   overflow: hidden;
-  border-radius: 5rem 1.25rem 1.25rem;
-  background: url("/assets/about-flow-solar-bess.jpg") center / cover;
+  background: url("/assets/about-konark-solar-panels.png") center / cover;
 }
 .ae-photo::after {
   content: "";
@@ -103,93 +92,6 @@
     linear-gradient(180deg, var(--g) 0%, rgba(7, 56, 43, 0.25) 14%, transparent 34%, rgba(7, 56, 43, 0.4) 100%),
     linear-gradient(rgba(7, 56, 43, 0.16), rgba(7, 56, 43, 0.16));
 }
-
-.ae-flow {
-  position: absolute;
-  z-index: 2;
-  left: 14px;
-  right: 14px;
-  bottom: 18px;
-  display: flex;
-  justify-content: space-between;
-  padding: 16px 10px;
-  border-radius: 18px;
-  background: rgba(7, 56, 43, 0.62);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(246, 164, 92, 0.3);
-}
-.ae-flow::before {
-  content: "";
-  position: absolute;
-  left: 12%;
-  right: 12%;
-  top: 41px;
-  height: 0;
-  border-top: 2px dashed rgba(246, 164, 92, 0.5);
-}
-
-.ae-dot {
-  position: absolute;
-  top: 36px;
-  left: 12%;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--o);
-  box-shadow: 0 0 0 5px rgba(238, 130, 39, 0.3);
-  animation: ae-h 3.6s ease-in-out infinite;
-}
-@keyframes ae-h {
-  0% { left: 12%; }
-  100% { left: calc(88% - 10px); }
-}
-
-.ae-n {
-  position: relative;
-  flex: 1;
-  text-align: center;
-  cursor: pointer;
-  transition: transform 0.3s;
-  outline: none;
-}
-.ae-n .c {
-  width: 50px;
-  height: 50px;
-  margin: 0 auto 10px;
-  border-radius: 50%;
-  background: var(--g);
-  border: 1px solid var(--o2);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background 0.3s, transform 0.4s, border-color 0.3s;
-}
-.ae-n svg {
-  width: 24px;
-  height: 24px;
-  fill: none;
-  stroke: var(--o2);
-  stroke-width: 1.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  transition: stroke 0.3s;
-}
-.ae-n span {
-  display: block;
-  font-family: var(--font-body, "Inter", system-ui, sans-serif);
-  font-size: 10.5px;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  line-height: 1.5;
-  color: #fff;
-}
-.ae-n:hover,
-.ae-n:focus-visible { transform: translateY(-5px); }
-.ae-n:hover .c,
-.ae-n:focus-visible .c { background: var(--o); border-color: var(--o); transform: scale(1.12) rotate(-8deg); }
-.ae-n:hover svg,
-.ae-n:focus-visible svg { stroke: #fff; }
 
 @media (min-width: 960px) {
   .ae-wrap { grid-template-columns: 1fr 1fr; min-height: 760px; }
@@ -209,10 +111,6 @@
     min-height: 560px;
     margin: 48px 32px;
   }
-  .ae-vis::before,
-  .ae-photo {
-    border-radius: 7rem 1.5rem 1.5rem;
-  }
   .ae-photo::after {
     background:
       linear-gradient(90deg, rgba(7, 56, 43, 0.6) 0%, transparent 30%),
@@ -220,41 +118,4 @@
       linear-gradient(rgba(7, 56, 43, 0.16), rgba(7, 56, 43, 0.16));
   }
 
-  .ae-flow {
-    left: auto;
-    right: 6%;
-    top: 50%;
-    bottom: auto;
-    transform: translateY(-50%);
-    flex-direction: column;
-    gap: 34px;
-    padding: 30px 34px;
-    width: 250px;
-  }
-  .ae-flow::before {
-    left: 59px;
-    right: auto;
-    top: 56px;
-    bottom: 56px;
-    height: auto;
-    border-top: 0;
-    border-left: 2px dashed rgba(246, 164, 92, 0.5);
-  }
-  .ae-dot { top: 56px; left: 54px; animation: ae-v 3.6s ease-in-out infinite; }
-  @keyframes ae-v {
-    0% { top: 56px; }
-    100% { top: calc(100% - 66px); }
-  }
-
-  .ae-n { display: flex; align-items: center; gap: 18px; text-align: left; flex: none; }
-  .ae-n .c { margin: 0; width: 52px; height: 52px; flex: none; }
-  .ae-n span { font-size: 12.5px; }
-  .ae-n:hover,
-  .ae-n:focus-visible { transform: translateX(6px); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ae-dot { animation: none; }
-  .ae-n,
-  .ae-n .c { transition: none; }
 }

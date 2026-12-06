@@ -58,7 +58,9 @@ export default function ElectricEnergyStorage() {
       <Hero
         title="Electric Energy Storage Products"
         tone="light"
-        backgroundImage="/assets/hero-electric-energy-storage-bg.png"
+        backgroundImage="/assets/hero-electric-energy-storage-renewable.png"
+        greenTint
+        fullScreen
       />
 
       <section className="relative overflow-hidden bg-paper py-16 lg:py-24">
@@ -91,10 +93,10 @@ export default function ElectricEnergyStorage() {
           </Reveal>
 
           <Reveal delay={0.1} className="relative w-full lg:mt-14">
-            <div className="relative overflow-hidden rounded-[2rem] rounded-bl-[6rem] border border-forest/10 bg-paper-dim shadow-[0_24px_60px_rgba(11,74,56,0.12)]">
+            <div className="relative overflow-hidden border border-forest/10 bg-paper-dim shadow-[0_24px_60px_rgba(11,74,56,0.12)]">
               <img
-                src="/assets/electric-energy-storage-sustainability.png"
-                alt="Energy storage for a sustainable tomorrow with solar panels, wind turbines, and utility-scale battery storage"
+                src="/assets/electric-energy-storage-solar-panels.png"
+                alt="Solar panels with a utility-scale energy storage system"
                 className="aspect-[2/1] w-full object-cover"
               />
             </div>

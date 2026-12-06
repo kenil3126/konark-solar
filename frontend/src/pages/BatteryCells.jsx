@@ -6,6 +6,9 @@ export default function BatteryCells() {
       eyebrow="Battery Cells"
       title="Prismatic cells engineered for stability and longevity"
       subtitle="Prismatic Lithium Ion and Prismatic Sodium Ion cells built to power our energy storage systems."
+      showPlaceholder={false}
+      backgroundImage="/assets/hero-battery-cells-sunlight.png"
+      greenTint
       sections={[
         {
           heading: "Prismatic Lithium Ion",

@@ -1,50 +1,22 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X, ChevronDown, Mail, Phone } from "lucide-react";
 import { nav, company } from "../lib/siteData";
 
 export default function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [openChild, setOpenChild] = useState(null);
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 16);
-    onScroll();
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
   return (
     <header className="fixed top-0 inset-x-0 z-50">
-      {/* Utility bar */}
-      <div
-        className={`hidden lg:block overflow-hidden transition-all duration-300 ${
-          scrolled ? "h-0 opacity-0" : "h-9 opacity-100"
-        }`}
-        style={{ background: "#0b3d31", color: "rgba(255,255,255,0.8)" }}
-      >
-        <div className="mx-auto max-w-7xl px-5 lg:px-8 h-9 flex items-center justify-between text-xs tracking-normal">
-          <p className="text-white/70">Solar PV Modules &amp; Battery Energy Storage Systems</p>
-          <div className="flex items-center gap-6">
-            <a href={`mailto:${company.email}`} className="flex items-center gap-1.5 text-white/70 hover:text-white">
-              <Mail size={12} /> {company.email}
-            </a>
-            <a href={company.phoneHref} aria-label="Call us" className="text-white/70 hover:text-white">
-              <Phone size={12} />
-            </a>
-          </div>
-        </div>
-      </div>
-
       {/* Main bar */}
       <div
         className="border-b border-line bg-white shadow-[0_8px_24px_rgba(11,61,49,0.12)]"
       >
         <div className="mx-auto max-w-7xl px-5 lg:px-8 flex items-center justify-between h-20">
           <Link to="/" className="flex items-center gap-2 shrink-0">
-            <img src="/assets/konark-logo.png" alt="Konark Energy" className="h-12 md:h-14 w-auto" />
+            <img src="/assets/konark-logo.png" alt="Konark Energy" className="h-14 md:h-16 w-auto" />
           </Link>
 
           <nav className="hidden lg:flex items-center gap-1">

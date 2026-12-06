@@ -12,6 +12,8 @@ export default function Contact() {
         title="Let's talk about your Energy Project"
         subtitle="Tell us about your residential, commercial or utility-scale requirement — our team will follow up shortly."
         tone="dark"
+        backgroundImage="/assets/hero-contact-solar-panels.png"
+        greenTint
       />
 
       <section className="relative overflow-hidden py-20 lg:py-28 bg-paper-dim">

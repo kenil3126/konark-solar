@@ -48,7 +48,7 @@ export default function ResidentialSolarModules() {
 
       <ApplicationsShowcase
         images={[
-          "/assets/residential-applications-1.png",
+          "/assets/residential-applications-installation.png",
           "/assets/residential-applications-2.png",
           "/assets/residential-applications-3.png",
           "/assets/residential-applications-4.png",

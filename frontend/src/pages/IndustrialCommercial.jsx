@@ -35,7 +35,9 @@ export default function IndustrialCommercial() {
         eyebrow="Energy Storage"
         title="Industrial & Commercial Products"
         tone="light"
-        backgroundImage="/assets/hero-industrial-commercial-bg.png"
+        backgroundImage="/assets/hero-industrial-commercial-rooftop-solar.png"
+        greenTint
+        fullScreen
       />
 
       <section className="relative overflow-hidden bg-paper pb-10 pt-16 lg:pb-14 lg:pt-24">
@@ -55,14 +57,10 @@ export default function IndustrialCommercial() {
           </Reveal>
 
           <Reveal delay={0.1} className="relative w-full lg:mt-14">
-            <div
-              aria-hidden="true"
-              className="absolute -right-5 -top-5 h-32 w-32 rounded-full border border-sun/40 sm:-right-7 sm:-top-7 sm:h-44 sm:w-44"
-            />
-            <div className="relative overflow-hidden rounded-[2rem] rounded-bl-[6rem] border border-forest/10 bg-paper-dim shadow-[0_24px_60px_rgba(11,74,56,0.14)]">
+            <div className="relative overflow-hidden border border-forest/10 bg-paper-dim shadow-[0_24px_60px_rgba(11,74,56,0.14)]">
               <img
-                src="/assets/industrial-commercial-solutions-banner-clean.png"
-                alt="Konark one-stop industrial and commercial energy storage solutions for manufacturing, commercial buildings, data centers, renewable energy, and grid support"
+                src="/assets/industrial-commercial-solutions-aerial.png"
+                alt="Aerial view of a solar-powered industrial facility and delivery trucks"
                 className="aspect-[16/9] w-full object-cover"
               />
             </div>

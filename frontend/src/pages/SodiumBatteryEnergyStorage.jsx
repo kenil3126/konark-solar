@@ -28,7 +28,9 @@ export default function SodiumBatteryEnergyStorage() {
         eyebrow="Energy Storage"
         title="Sodium Battery Energy Storage"
         tone="light"
-        backgroundImage="/assets/hero-sodium-battery-energy-storage-bg.png"
+        backgroundImage="/assets/hero-sodium-battery-solar-farm.png"
+        greenTint
+        fullScreen
       />
 
       <section className="overflow-hidden bg-paper py-16 lg:py-24">
@@ -53,10 +55,10 @@ export default function SodiumBatteryEnergyStorage() {
             </div>
           </Reveal>
           <ImageReveal className="relative">
-            <div className="overflow-hidden rounded-2xl border border-forest/10 bg-white shadow-[0_24px_60px_rgba(11,61,49,0.16)]">
+            <div className="overflow-hidden border border-forest/10 bg-white shadow-[0_24px_60px_rgba(11,61,49,0.16)]">
               <img
-                src="/assets/sodium-partnership-image.png"
-                alt="Konark solar and energy storage solutions across residential, commercial, and industrial applications"
+                src="/assets/sodium-battery-renewable-storage.png"
+                alt="Sodium-ion energy storage systems beside a solar farm and wind turbines"
                 className="aspect-[3/2] w-full object-cover transition-transform duration-700 hover:scale-[1.015]"
                 loading="lazy"
               />

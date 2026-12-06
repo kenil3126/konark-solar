@@ -2,7 +2,6 @@ import Hero from "../components/Hero";
 import WhoWeAre from "../components/WhoWeAre";
 import MissionBanner from "../components/MissionBanner";
 import ProductStack from "../components/ProductStack";
-import SectorsCarousel from "../components/SectorsCarousel";
 import Certifications from "../components/Certifications";
 import CTABanner from "../components/CTABanner";
 
@@ -15,8 +14,8 @@ export default function Home() {
         subtitle="Engineered to enhance power efficiency, provide energy security and facilitate seamless integration of renewable energy sources."
         ctaLabel="Explore Energy Storage Solutions"
         ctaTo="/energy-storage/electric-energy-storage"
-        tone="light"
-        backgroundImage="/assets/hero-energy-storage-bg.png"
+        backgroundImage="/assets/home-solar-farm-banner.png"
+        greenTint
       />
 
       <section className="relative overflow-hidden border-y border-line bg-paper-dim py-16 sm:py-20 lg:py-24">
@@ -68,6 +67,8 @@ export default function Home() {
         ctaTo="/solar-modules/n-type"
         tone="light"
         backgroundImage="/assets/hero-solar-modules-bg.png"
+        greenTint={false}
+        fullScreen={false}
         titleSize="text-3xl sm:text-4xl lg:text-5xl"
         titleWeight="font-semibold"
       />
@@ -95,7 +96,6 @@ export default function Home() {
         ]}
       />
 
-      <SectorsCarousel />
       <Certifications />
       <CTABanner />
     </>

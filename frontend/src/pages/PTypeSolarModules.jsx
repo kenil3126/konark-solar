@@ -48,12 +48,12 @@ export default function PTypeSolarModules() {
 
       <ApplicationsShowcase
         images={[
-          "/assets/ptype-applications-1.png",
+          "/assets/ptype-applications-rooftop.png",
           "/assets/ptype-applications-2.png",
-          "/assets/ptype-applications-3.png",
+          "/assets/ptype-applications-rooftop-installation.png",
           "/assets/ptype-applications-4.png",
         ]}
-        imageAlt="P-type Solar Modules deployed at a utility-scale solar farm"
+        imageAlt="P-type solar module applications"
       />
 
       <Certifications />

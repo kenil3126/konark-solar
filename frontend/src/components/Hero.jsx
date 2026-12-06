@@ -10,6 +10,8 @@ export default function Hero({
   ctaTo,
   watermark,
   backgroundImage,
+  greenTint = true,
+  fullScreen = true,
   titleSize = "text-4xl sm:text-5xl lg:text-6xl",
   titleWeight = "font-medium",
 }) {
@@ -17,11 +19,11 @@ export default function Hero({
 
   return (
     <section
-      className="relative min-h-[92vh] flex items-end overflow-hidden bg-forest text-white"
+      className={`relative ${fullScreen ? "min-h-screen" : "min-h-[92vh]"} flex items-end overflow-hidden bg-forest text-white`}
       style={
         backgroundImage
           ? {
-              backgroundImage: `linear-gradient(90deg, rgba(7,56,43,0.92) 0%, rgba(7,56,43,0.64) 46%, rgba(7,56,43,0.1) 100%), url(${backgroundImage})`,
+              backgroundImage: `${greenTint ? "linear-gradient(rgba(24,92,61,0.18), rgba(24,92,61,0.18)), linear-gradient(90deg, rgba(7,56,43,0.78) 0%, rgba(7,56,43,0.42) 46%, rgba(7,56,43,0.08) 100%)" : "linear-gradient(90deg, rgba(7,56,43,0.92) 0%, rgba(7,56,43,0.64) 46%, rgba(7,56,43,0.1) 100%)"}, url(${backgroundImage})`,
               backgroundSize: "cover",
               backgroundPosition: "center",
             }

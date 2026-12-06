@@ -110,13 +110,13 @@ export default function NTypeSolarModules() {
 
       <ApplicationsShowcase
         images={[
-          "/assets/ntype-applications-1.png",
-          "/assets/ntype-applications-2.png",
-          "/assets/ntype-applications-3.png",
-          "/assets/ntype-applications-4.png",
-          "/assets/ntype-applications-5.png",
+          "/assets/ntype-use-case-1.png",
+          "/assets/ntype-use-case-2.png",
+          "/assets/ntype-use-case-3.png",
+          "/assets/ntype-use-case-4.png",
+          "/assets/ntype-use-case-5.png",
         ]}
-        imageAlt="N-type Solar Modules installed on residential rooftop"
+        imageAlt="Solar panel installations and maintenance applications"
       />
 
       <Certifications />

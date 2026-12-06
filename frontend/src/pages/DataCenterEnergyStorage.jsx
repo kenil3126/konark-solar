@@ -28,7 +28,9 @@ export default function DataCenterEnergyStorage() {
         eyebrow="Energy Storage"
         title="Data Center Energy Storage"
         tone="light"
-        backgroundImage="/assets/hero-data-center-energy-storage-bg.png"
+        backgroundImage="/assets/hero-data-center-server-room.png"
+        greenTint
+        fullScreen
       />
 
       <section className="overflow-hidden bg-paper py-16 lg:py-24">
@@ -49,19 +51,11 @@ export default function DataCenterEnergyStorage() {
               </p>
             </div>
           </Reveal>
-          <ImageReveal className="relative isolate px-3 pb-3 pt-8 sm:px-5 sm:pb-5 sm:pt-10">
-            <div
-              aria-hidden="true"
-              className="absolute inset-x-8 bottom-7 top-10 rotate-[-3deg] rounded-[2rem] rounded-tr-[5rem] bg-sun/15 sm:inset-x-10 sm:bottom-9 sm:top-12"
-            />
-            <div
-              aria-hidden="true"
-              className="absolute inset-x-1 bottom-1 top-7 rounded-[2rem] rounded-bl-[5rem] border border-forest/20 sm:inset-x-2 sm:bottom-2 sm:top-8"
-            />
-            <div className="relative overflow-hidden rounded-[2rem] rounded-tr-[5rem] border border-white/70 bg-forest shadow-[0_30px_70px_rgba(11,74,56,0.20)]">
+          <ImageReveal className="relative isolate">
+            <div className="relative overflow-hidden border border-white/70 bg-forest shadow-[0_30px_70px_rgba(11,74,56,0.20)]">
               <img
-                src="/assets/data-center-server-room.png"
-                alt="Modern data center server room with energy storage equipment"
+                src="/assets/data-center-operator-server-room.png"
+                alt="Data center technician inspecting server equipment"
                 className="aspect-[16/9] w-full object-cover transition-transform duration-700 hover:scale-[1.025]"
                 loading="lazy"
               />

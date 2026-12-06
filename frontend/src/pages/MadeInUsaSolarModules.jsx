@@ -47,11 +47,11 @@ export default function MadeInUsaSolarModules() {
 
       <ApplicationsShowcase
         images={[
-          "/assets/made-in-usa-applications-1.png",
-          "/assets/made-in-usa-applications-2.png",
-          "/assets/made-in-usa-applications-3.png",
+          "/assets/made-in-usa-use-case-1.png",
+          "/assets/made-in-usa-use-case-2.png",
+          "/assets/made-in-usa-use-case-3.png",
         ]}
-        imageAlt="Made in USA Solar Modules deployed at a utility-scale solar farm"
+        imageAlt="Solar panel installations and maintenance applications"
       />
 
       <Certifications />

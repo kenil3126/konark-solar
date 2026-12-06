@@ -3,10 +3,27 @@ import Reveal from "./Reveal";
 import WordReveal from "./WordReveal";
 import CTABanner from "./CTABanner";
 
-export default function ContentPage({ eyebrow, title, subtitle, sections, showPlaceholder = true }) {
+export default function ContentPage({
+  eyebrow,
+  title,
+  subtitle,
+  sections,
+  showPlaceholder = true,
+  backgroundImage,
+  greenTint,
+  fullScreen,
+}) {
   return (
     <>
-      <Hero eyebrow={eyebrow} title={title} subtitle={subtitle} tone="dark" />
+      <Hero
+        eyebrow={eyebrow}
+        title={title}
+        subtitle={subtitle}
+        tone="dark"
+        backgroundImage={backgroundImage}
+        greenTint={greenTint}
+        fullScreen={fullScreen}
+      />
 
       <section className="py-20 lg:py-28 bg-paper">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">

@@ -6,6 +6,10 @@ export default function SolarModules() {
       eyebrow="Solar PV Modules"
       title="High-efficiency PV modules engineered for endurance"
       subtitle="N Type, P Type, Made in USA and Residential modules built for maximum yield across every deployment scale."
+      showPlaceholder={false}
+      backgroundImage="/assets/hero-solar-modules-fields.png"
+      greenTint
+      fullScreen
       sections={[
         {
           heading: "Advanced Cell Technology",

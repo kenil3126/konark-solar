@@ -26,11 +26,10 @@ export default function WhoWeAre() {
         </div>
         <Reveal delay={0.15} className="lg:col-span-6">
           <div className="relative mx-auto max-w-2xl lg:ml-auto">
-            <div className="absolute -right-3 -top-3 h-24 w-24 rounded-tr-[2.5rem] border-r-2 border-t-2 border-sun sm:-right-4 sm:-top-4 sm:h-32 sm:w-32" />
-            <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] rounded-tl-[5rem] shadow-[0_24px_60px_rgba(11,61,49,0.16)] sm:rounded-tl-[7rem]">
+            <div className="relative aspect-[4/3] overflow-hidden shadow-[0_24px_60px_rgba(11,61,49,0.16)]">
               <img
-                src="/assets/who-we-are-solar-storage.png"
-                alt="Utility-scale solar farm paired with battery energy storage"
+                src="/assets/who-we-are-solar-farm.png"
+                alt="Solar farm at sunset"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />
