@@ -4,7 +4,6 @@ import FeatureGridLight from "../components/FeatureGridLight";
 import SpecTierCard from "../components/SpecTierCard";
 import ApplicationsShowcase from "../components/ApplicationsShowcase";
 import Certifications from "../components/Certifications";
-import CTABanner from "../components/CTABanner";
 
 const residentialFeatures = [
   { icon: Minimize2, label: "Compact design" },
@@ -58,7 +57,6 @@ export default function ResidentialSolarModules() {
 
       <Certifications />
 
-      <CTABanner title="Empower your home with clean energy." />
     </>
   );
 }

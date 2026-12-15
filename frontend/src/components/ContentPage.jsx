@@ -1,7 +1,6 @@
 import Hero from "./Hero";
 import Reveal from "./Reveal";
 import WordReveal from "./WordReveal";
-import CTABanner from "./CTABanner";
 
 export default function ContentPage({
   eyebrow,
@@ -54,7 +53,6 @@ export default function ContentPage({
         </div>
       </section>
 
-      <CTABanner />
     </>
   );
 }

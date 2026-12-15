@@ -5,13 +5,13 @@ export default function WhoWeAre() {
   return (
     <section className="relative py-24 lg:py-32 bg-paper">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 lg:grid-cols-12 lg:gap-16 lg:px-8">
-        <div className="text-center lg:col-span-6">
+        <div className="min-w-0 text-center lg:col-span-6">
           <h2 className="mb-5 text-xl font-extrabold uppercase tracking-[0.16em] text-sun sm:text-2xl">
             Who We Are
           </h2>
           <WordReveal
             as="h3"
-            text="Solar and storage technology, sourced globally, engineered for reliability."
+            text="Solar and storage technology, sourced globally, engineered for reliability."
             className="mb-10 font-display text-2xl font-bold leading-[1.15] tracking-[-0.02em] text-ink sm:text-3xl lg:text-4xl xl:text-5xl"
           />
           <Reveal delay={0.1}>
@@ -24,7 +24,7 @@ export default function WhoWeAre() {
             </p>
           </Reveal>
         </div>
-        <Reveal delay={0.15} className="lg:col-span-6">
+        <Reveal delay={0.15} className="min-w-0 lg:col-span-6">
           <div className="relative mx-auto max-w-2xl lg:ml-auto">
             <div className="relative aspect-[4/3] overflow-hidden shadow-[0_24px_60px_rgba(11,61,49,0.16)]">
               <img

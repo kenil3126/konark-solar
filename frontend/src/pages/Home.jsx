@@ -3,7 +3,6 @@ import WhoWeAre from "../components/WhoWeAre";
 import MissionBanner from "../components/MissionBanner";
 import ProductStack from "../components/ProductStack";
 import Certifications from "../components/Certifications";
-import CTABanner from "../components/CTABanner";
 
 export default function Home() {
   return (
@@ -12,53 +11,11 @@ export default function Home() {
         eyebrow="Battery Energy Storage Systems"
         title="Intelligent Energy Storage Systems"
         subtitle="Engineered to enhance power efficiency, provide energy security and facilitate seamless integration of renewable energy sources."
-        ctaLabel="Explore Energy Storage Solutions"
-        ctaTo="/energy-storage/electric-energy-storage"
+        ctaLabel="Explore Solar Modules"
+        ctaTo="/solar-modules/n-type"
         backgroundImage="/assets/home-solar-farm-banner.png"
         greenTint
       />
-
-      <section className="relative overflow-hidden border-y border-line bg-paper-dim py-16 sm:py-20 lg:py-24">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full border border-forest/10 sm:h-96 sm:w-96"
-        />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 lg:grid-cols-12 lg:gap-16 lg:px-8">
-          <div className="lg:col-span-7">
-            <p className="mb-5 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-forest-light sm:text-sm">
-              <span className="h-1.5 w-8 bg-sun" />
-              Intelligent energy storage
-            </p>
-            <h2 className="max-w-3xl font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-ink sm:text-3xl lg:text-4xl">
-              Pairing Solar Modules with Intelligent Energy Storage Systems to
-              provide seamless round the clock Energy Independence.
-            </h2>
-          </div>
-          <div className="lg:col-span-5">
-            <div className="relative mx-auto flex min-h-52 max-w-md items-center justify-between overflow-hidden rounded-sm bg-forest px-7 py-8 text-paper shadow-[0_20px_50px_rgba(11,74,56,0.16)] sm:px-10">
-              <div
-                aria-hidden="true"
-                className="absolute -right-10 -top-20 h-64 w-64 rounded-full border border-white/10"
-              />
-              <div
-                aria-hidden="true"
-                className="absolute -right-1 -top-11 h-44 w-44 rounded-full border border-white/10"
-              />
-              <div className="relative">
-                <p className="font-display text-6xl font-medium leading-none tracking-[-0.05em] text-sun sm:text-7xl">
-                  24/7
-                </p>
-                <p className="mt-3 text-xs font-semibold uppercase tracking-[0.18em] text-white/75 sm:text-sm">
-                  Power with confidence
-                </p>
-              </div>
-              <div className="relative mr-2 grid h-14 w-14 place-items-center rounded-full border border-sun/70 sm:h-16 sm:w-16">
-                <span className="h-3 w-3 rounded-full bg-sun shadow-[0_0_20px_rgba(238,130,39,0.65)]" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
       <Hero
         title="Powering the future with high-efficiency PV modules engineered for endurance"
@@ -97,7 +54,6 @@ export default function Home() {
       />
 
       <Certifications />
-      <CTABanner />
     </>
   );
 }

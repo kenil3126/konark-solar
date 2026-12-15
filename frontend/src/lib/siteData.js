@@ -6,7 +6,7 @@ export const nav = [
     to: "/energy-storage",
     children: [
       { label: "Electric Energy Storage", to: "/energy-storage/electric-energy-storage" },
-      { label: "Industrial & Commercial", to: "/energy-storage/industrial-commercial" },
+      { label: "Commercial & Industrial", to: "/energy-storage/industrial-commercial" },
       { label: "Data Center Energy Storage", to: "/energy-storage/data-center-energy-storage" },
       { label: "Sodium Battery Energy Storage", to: "/energy-storage/sodium-battery-energy-storage" },
     ],
@@ -34,8 +34,8 @@ export const nav = [
 
 export const company = {
   name: "Konark Energy",
-  address: "1560 E Southlake Blvd Suite 100, Southlake, TX 76092",
+  address: "1560 E Southlake Blvd Suite 101, Southlake, TX 76092",
   email: "info@konarkinc.com",
-  phone: "+1 214-366-1070",
-  phoneHref: "tel:+12143661070",
+  phone: "+1 214 366 0079",
+  phoneHref: "tel:+12143660079",
 };

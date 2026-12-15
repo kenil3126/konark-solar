@@ -3,7 +3,6 @@ import Reveal from "../components/Reveal";
 import ProductSpecCard from "../components/ProductSpecCard";
 import ButtonRow from "../components/ButtonRow";
 import CertBadges from "../components/CertBadges";
-import CTABanner from "../components/CTABanner";
 import { Activity, ArrowRight, BatteryCharging, Cpu, Gauge, Zap } from "lucide-react";
 
 const certs = [
@@ -178,7 +177,6 @@ export default function ElectricEnergyStorage() {
 
       <CertBadges items={certs} />
 
-      <CTABanner title="Partner with us to power a sustainable future." />
     </>
   );
 }

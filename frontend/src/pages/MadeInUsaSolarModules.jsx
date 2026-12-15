@@ -4,7 +4,6 @@ import FeatureGridLight from "../components/FeatureGridLight";
 import SpecTierCard from "../components/SpecTierCard";
 import ApplicationsShowcase from "../components/ApplicationsShowcase";
 import Certifications from "../components/Certifications";
-import CTABanner from "../components/CTABanner";
 
 const usaFeatures = [
   { icon: ShieldCheck, label: "High manufacturing standards" },
@@ -56,7 +55,6 @@ export default function MadeInUsaSolarModules() {
 
       <Certifications />
 
-      <CTABanner title="Premium solar technology with global compliance." />
     </>
   );
 }

@@ -3,7 +3,6 @@ import AboutFlow from "../components/AboutFlow";
 import VisionMission from "../components/VisionMission";
 import Strengths from "../components/Strengths";
 import Certifications from "../components/Certifications";
-import AboutGetInTouch from "../components/AboutGetInTouch";
 
 export default function About() {
   return (
@@ -22,7 +21,6 @@ export default function About() {
       <VisionMission />
       <Strengths />
       <Certifications />
-      <AboutGetInTouch />
     </>
   );
 }

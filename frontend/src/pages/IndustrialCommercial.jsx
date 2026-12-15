@@ -3,7 +3,6 @@ import Reveal from "../components/Reveal";
 import ProductSpecCard from "../components/ProductSpecCard";
 import ButtonRow from "../components/ButtonRow";
 import CertBadges from "../components/CertBadges";
-import CTABanner from "../components/CTABanner";
 import { Boxes, Factory, Globe2, Settings2 } from "lucide-react";
 
 const certs = [
@@ -33,7 +32,7 @@ export default function IndustrialCommercial() {
     <>
       <Hero
         eyebrow="Energy Storage"
-        title="Industrial & Commercial Products"
+        title="Commercial & Industrial Products"
         tone="light"
         backgroundImage="/assets/hero-industrial-commercial-rooftop-solar.png"
         greenTint
@@ -115,7 +114,6 @@ export default function IndustrialCommercial() {
 
       <CertBadges items={certs} />
 
-      <CTABanner title="Partner with us to power a sustainable future." />
     </>
   );
 }

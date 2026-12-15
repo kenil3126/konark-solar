@@ -4,7 +4,6 @@ import FeatureGridLight from "../components/FeatureGridLight";
 import SpecTierCard from "../components/SpecTierCard";
 import ApplicationsShowcase from "../components/ApplicationsShowcase";
 import Certifications from "../components/Certifications";
-import CTABanner from "../components/CTABanner";
 
 const ptypeFeatures = [
   { icon: ShieldCheck, label: "Economical and reliable" },
@@ -58,7 +57,6 @@ export default function PTypeSolarModules() {
 
       <Certifications />
 
-      <CTABanner title="Reliable solar performance with cost efficiency." />
     </>
   );
 }

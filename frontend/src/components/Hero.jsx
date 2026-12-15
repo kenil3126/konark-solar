@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 
 export default function Hero({
-  eyebrow,
   title,
   subtitle,
   ctaLabel,
@@ -45,17 +44,6 @@ export default function Hero({
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 lg:px-8 w-full">
         <div className="max-w-4xl pt-40 pb-20 lg:pb-24">
-          {eyebrow && (
-            <motion.p
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6 }}
-              className="text-base lg:text-lg font-semibold tracking-wide text-sun-light mb-6"
-            >
-              {eyebrow}
-            </motion.p>
-          )}
-
           <h1
             aria-label={title}
             className={`font-display ${titleSize} ${titleWeight} leading-[1.08] mb-7 tracking-[-0.02em]`}

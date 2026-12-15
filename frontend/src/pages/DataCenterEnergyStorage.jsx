@@ -4,7 +4,6 @@ import ImageReveal from "../components/ImageReveal";
 import ProductSpecCard from "../components/ProductSpecCard";
 import ButtonRow from "../components/ButtonRow";
 import CertBadges from "../components/CertBadges";
-import CTABanner from "../components/CTABanner";
 
 const certs = [
   "IEC",
@@ -91,7 +90,6 @@ export default function DataCenterEnergyStorage() {
 
       <CertBadges items={certs} />
 
-      <CTABanner title="Partner with us to power a sustainable future." />
     </>
   );
 }

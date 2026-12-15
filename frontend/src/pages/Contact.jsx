@@ -53,6 +53,9 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-xs font-semibold tracking-wide text-slate mb-1">Phone</p>
+                    <a href={company.phoneHref} className="text-ink hover:text-forest">
+                      {company.phone}
+                    </a>
                   </div>
                 </div>
               </div>

@@ -36,17 +36,17 @@ const downloads = [
 
 export default function Footer() {
   return (
-    <footer className="relative bg-[#080b0a] text-paper/90">
+    <footer className="relative bg-[#080b0a] text-white">
       <div className="mx-auto max-w-7xl px-5 lg:px-8 py-16">
         <Reveal>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
             <div>
-              <h5 className="text-base lg:text-lg font-semibold tracking-wide text-sun-light mb-4 pb-3 border-b border-white/15">Our Headquarters</h5>
-              <p className="text-sm text-paper/70 leading-relaxed">{company.address}</p>
+              <h5 className="text-base lg:text-lg font-semibold tracking-wide text-sun-light mb-4 pb-3 border-b border-white/15">Main Office</h5>
+              <p className="text-sm leading-relaxed">{company.address}</p>
             </div>
             <div>
               <h5 className="text-base lg:text-lg font-semibold tracking-wide text-sun-light mb-4 pb-3 border-b border-white/15">Links</h5>
-              <ul className="space-y-2 text-sm text-paper/70">
+              <ul className="space-y-2 text-sm">
                 {nav.map((n) => (
                   <li key={n.label}>
                     <Link to={n.to} className="hover:text-white">
@@ -58,7 +58,7 @@ export default function Footer() {
             </div>
             <div>
               <h5 className="text-base lg:text-lg font-semibold tracking-wide text-sun-light mb-4 pb-3 border-b border-white/15">Downloads</h5>
-              <ul className="space-y-2 text-sm text-paper/70">
+              <ul className="space-y-2 text-sm">
                 {downloads.map((d) => (
                   <li key={d.label}>
                     <a href={d.href} target="_blank" rel="noreferrer" className="hover:text-white">
@@ -83,7 +83,7 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-            <p className="text-xs text-paper/50 text-center">
+            <p className="text-xs text-center">
               © Copyright {new Date().getFullYear()} Konark Energy — All Rights Reserved.
             </p>
           </div>

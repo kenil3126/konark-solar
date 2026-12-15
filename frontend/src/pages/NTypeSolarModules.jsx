@@ -5,7 +5,6 @@ import VariantsGrid from "../components/VariantsGrid";
 import SpecTierCard from "../components/SpecTierCard";
 import ApplicationsShowcase from "../components/ApplicationsShowcase";
 import Certifications from "../components/Certifications";
-import CTABanner from "../components/CTABanner";
 
 const efficiencyFeatures = [
   { icon: Zap, label: "Maximized energy gains with Bifacial N-Type Module" },
@@ -121,7 +120,6 @@ export default function NTypeSolarModules() {
 
       <Certifications />
 
-      <CTABanner title="Upgrade to High-Efficiency Solar Solutions." />
     </>
   );
 }
