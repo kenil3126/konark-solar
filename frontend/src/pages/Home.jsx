@@ -24,6 +24,7 @@ export default function Home() {
           "/assets/home-main-banner-3.jpg",
         ]}
         greenTint
+        belowNavbarBackgroundIndex={1}
       />
 
       <Hero

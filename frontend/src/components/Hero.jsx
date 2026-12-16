@@ -17,6 +17,7 @@ export default function Hero({
   contentBox = false,
   titleSize = "text-4xl sm:text-5xl lg:text-6xl",
   titleWeight = "font-medium",
+  belowNavbarBackgroundIndex = null,
 }) {
   const words = String(title).split(" ");
   const gallery = backgroundImages?.length
@@ -35,6 +36,8 @@ export default function Hero({
   }, [gallery.length]);
 
   const activeBackground = gallery[activeIndex];
+  const startBackgroundBelowNavbar =
+    belowNavbarBackgroundIndex !== null && activeIndex === belowNavbarBackgroundIndex;
 
   return (
     <section
@@ -42,7 +45,7 @@ export default function Hero({
         contentBox ? "items-center" : "items-end"
       } overflow-hidden bg-forest text-white ${contentBox ? "px-12 py-12" : ""}`}
       style={
-        activeBackground && !contentBox
+        activeBackground && !contentBox && !startBackgroundBelowNavbar
           ? {
               backgroundImage: `${greenTint ? "linear-gradient(rgba(24,92,61,0.18), rgba(24,92,61,0.18)), linear-gradient(90deg, rgba(7,56,43,0.78) 0%, rgba(7,56,43,0.42) 46%, rgba(7,56,43,0.08) 100%)" : "linear-gradient(90deg, rgba(7,56,43,0.92) 0%, rgba(7,56,43,0.64) 46%, rgba(7,56,43,0.1) 100%)"}, url(${activeBackground})`,
               backgroundSize: "cover",
@@ -51,6 +54,18 @@ export default function Hero({
           : undefined
       }
     >
+      {activeBackground && startBackgroundBelowNavbar && (
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 top-20 bottom-0 z-0"
+          style={{
+            backgroundImage: `${greenTint ? "linear-gradient(rgba(24,92,61,0.18), rgba(24,92,61,0.18)), linear-gradient(90deg, rgba(7,56,43,0.78) 0%, rgba(7,56,43,0.42) 46%, rgba(7,56,43,0.08) 100%)" : "linear-gradient(90deg, rgba(7,56,43,0.92) 0%, rgba(7,56,43,0.64) 46%, rgba(7,56,43,0.1) 100%)"}, url(${activeBackground})`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
+        />
+      )}
+
       {watermark && (
         <div
           aria-hidden="true"
