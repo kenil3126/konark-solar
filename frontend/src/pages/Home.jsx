@@ -11,9 +11,18 @@ export default function Home() {
         eyebrow="Battery Energy Storage Systems"
         title="Intelligent Energy Storage Systems"
         subtitle="Engineered to enhance power efficiency, provide energy security and facilitate seamless integration of renewable energy sources."
-        ctaLabel="Explore Solar Modules"
-        ctaTo="/solar-modules/n-type"
-        backgroundImage="/assets/home-solar-farm-banner.png"
+        slideSubtitles={[
+          "Engineered to enhance power efficiency, provide energy security and facilitate seamless integration of renewable energy sources.",
+          "Partner with us to power a sustainable future",
+          "Premium solar technology with global compliancex",
+        ]}
+        ctaLabel="Explore Energy Storage Solutions"
+        ctaTo="/energy-storage"
+        backgroundImages={[
+          "/assets/home-main-banner.png",
+          "/assets/home-main-banner-2.jpg",
+          "/assets/home-main-banner-3.jpg",
+        ]}
         greenTint
       />
 
@@ -28,6 +37,7 @@ export default function Home() {
         fullScreen={false}
         titleSize="text-3xl sm:text-4xl lg:text-5xl"
         titleWeight="font-semibold"
+        contentBox
       />
 
       <WhoWeAre />

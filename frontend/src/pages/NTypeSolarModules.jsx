@@ -24,6 +24,7 @@ export default function NTypeSolarModules() {
         subtitle="N-type Solar Modules represent the next generation of photovoltaic technology, offering superior efficiency, lower degradation and enhanced performance under real-world conditions. Unlike traditional P-type modules, N-type cells are resistant to light-induced degradation (LID), ensuring higher long-term energy yield."
         tone="light"
         backgroundImage="/assets/hero-ntype-solar-modules-bg.png"
+        greenTint
       />
 
       <FeatureGridLight
@@ -109,9 +110,7 @@ export default function NTypeSolarModules() {
 
       <ApplicationsShowcase
         images={[
-          "/assets/ntype-use-case-1.png",
           "/assets/ntype-use-case-2.png",
-          "/assets/ntype-use-case-3.png",
           "/assets/ntype-use-case-4.png",
           "/assets/ntype-use-case-5.png",
         ]}

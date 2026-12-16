@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
@@ -5,24 +6,45 @@ import { ArrowUpRight } from "lucide-react";
 export default function Hero({
   title,
   subtitle,
+  slideSubtitles,
   ctaLabel,
   ctaTo,
   watermark,
   backgroundImage,
+  backgroundImages,
   greenTint = true,
   fullScreen = true,
+  contentBox = false,
   titleSize = "text-4xl sm:text-5xl lg:text-6xl",
   titleWeight = "font-medium",
 }) {
   const words = String(title).split(" ");
+  const gallery = backgroundImages?.length
+    ? backgroundImages
+    : backgroundImage
+      ? [backgroundImage]
+      : [];
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    if (gallery.length < 2) return undefined;
+    const timer = setInterval(() => {
+      setActiveIndex((index) => (index + 1) % gallery.length);
+    }, 10000);
+    return () => clearInterval(timer);
+  }, [gallery.length]);
+
+  const activeBackground = gallery[activeIndex];
 
   return (
     <section
-      className={`relative ${fullScreen ? "min-h-screen" : "min-h-[92vh]"} flex items-end overflow-hidden bg-forest text-white`}
+      className={`relative ${fullScreen ? "min-h-screen" : "min-h-[92vh]"} flex ${
+        contentBox ? "items-center" : "items-end"
+      } overflow-hidden bg-forest text-white ${contentBox ? "px-12 py-12" : ""}`}
       style={
-        backgroundImage
+        activeBackground && !contentBox
           ? {
-              backgroundImage: `${greenTint ? "linear-gradient(rgba(24,92,61,0.18), rgba(24,92,61,0.18)), linear-gradient(90deg, rgba(7,56,43,0.78) 0%, rgba(7,56,43,0.42) 46%, rgba(7,56,43,0.08) 100%)" : "linear-gradient(90deg, rgba(7,56,43,0.92) 0%, rgba(7,56,43,0.64) 46%, rgba(7,56,43,0.1) 100%)"}, url(${backgroundImage})`,
+              backgroundImage: `${greenTint ? "linear-gradient(rgba(24,92,61,0.18), rgba(24,92,61,0.18)), linear-gradient(90deg, rgba(7,56,43,0.78) 0%, rgba(7,56,43,0.42) 46%, rgba(7,56,43,0.08) 100%)" : "linear-gradient(90deg, rgba(7,56,43,0.92) 0%, rgba(7,56,43,0.64) 46%, rgba(7,56,43,0.1) 100%)"}, url(${activeBackground})`,
               backgroundSize: "cover",
               backgroundPosition: "center",
             }
@@ -42,8 +64,23 @@ export default function Hero({
         />
       )}
 
-      <div className="relative z-10 mx-auto max-w-7xl px-5 lg:px-8 w-full">
-        <div className="max-w-4xl pt-40 pb-20 lg:pb-24">
+      <div className={`relative z-10 mx-auto max-w-7xl w-full ${contentBox ? "" : "px-5 lg:px-8"}`}>
+        <div
+          className={
+            contentBox
+            ? "mx-auto min-h-[520px] w-full max-w-6xl rounded-lg border border-white/20 p-8 shadow-2xl sm:p-10 lg:p-14 flex flex-col justify-end"
+              : "max-w-4xl pt-40 pb-20 lg:pb-24"
+          }
+          style={
+            contentBox && activeBackground
+              ? {
+                  backgroundImage: `linear-gradient(90deg, rgba(7,56,43,0.92) 0%, rgba(7,56,43,0.66) 48%, rgba(7,56,43,0.12) 100%), url(${activeBackground})`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                }
+              : undefined
+          }
+        >
           <h1
             aria-label={title}
             className={`font-display ${titleSize} ${titleWeight} leading-[1.08] mb-7 tracking-[-0.02em]`}
@@ -69,7 +106,7 @@ export default function Hero({
               transition={{ duration: 0.7, delay: 0.6 }}
               className="text-lg leading-relaxed mb-10 max-w-xl text-white/80"
             >
-              {subtitle}
+              {slideSubtitles?.[activeIndex] || subtitle}
             </motion.p>
           )}
 
