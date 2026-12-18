@@ -10,10 +10,24 @@ export default function Home() {
       <Hero
         eyebrow="Battery Energy Storage Systems"
         title=""
-        subtitle="Empower Your Future with Clean Energy."
+        subtitle={
+          <>
+            Empower Your Future
+            <br />
+            with clean energy.
+          </>
+        }
         slideSubtitles={[
-          "Empower Your Future with Clean Energy.",
-          "Partner with us to power a sustainable future",
+          <>
+            Empower Your Future
+            <br />
+            with clean energy.
+          </>,
+          <>
+            Partner with us to power
+            <br />
+            a sustainable future
+          </>,
           <>
             Premium solar technology
             <br />
@@ -24,6 +38,7 @@ export default function Home() {
         ctaTo="/solar-modules"
         subtitleSize="text-[30px] lg:text-[48px]"
         subtitleClass="font-semibold tracking-[-0.02em] text-white"
+        subtitleMaxWidth="max-w-4xl"
         backgroundImages={[
           "/assets/home-main-banner.png",
           "/assets/home-main-banner-2.jpg",
