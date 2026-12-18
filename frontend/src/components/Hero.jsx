@@ -17,6 +17,8 @@ export default function Hero({
   contentBox = false,
   titleSize = "text-4xl sm:text-5xl lg:text-6xl",
   titleWeight = "font-medium",
+  subtitleSize = "text-lg",
+  subtitleClass = "",
   belowNavbarBackgroundIndex = null,
 }) {
   const words = String(title).split(" ");
@@ -119,7 +121,7 @@ export default function Hero({
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.7, delay: 0.6 }}
-              className="text-lg leading-relaxed mb-10 max-w-xl text-white/80"
+              className={`${subtitleSize} ${subtitleClass || "text-white/80"} leading-relaxed mb-10 max-w-xl`}
             >
               {slideSubtitles?.[activeIndex] || subtitle}
             </motion.p>

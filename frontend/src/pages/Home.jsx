@@ -9,15 +9,21 @@ export default function Home() {
     <>
       <Hero
         eyebrow="Battery Energy Storage Systems"
-        title="Intelligent Energy Storage Systems"
-        subtitle="Engineered to enhance power efficiency, provide energy security and facilitate seamless integration of renewable energy sources."
+        title=""
+        subtitle="Empower Your Future with Clean Energy."
         slideSubtitles={[
-          "Engineered to enhance power efficiency, provide energy security and facilitate seamless integration of renewable energy sources.",
+          "Empower Your Future with Clean Energy.",
           "Partner with us to power a sustainable future",
-          "Premium solar technology with global compliancex",
+          <>
+            Premium solar technology
+            <br />
+            with global compliance
+          </>,
         ]}
         ctaLabel="Explore Energy Storage Solutions"
-        ctaTo="/energy-storage"
+        ctaTo="/solar-modules"
+        subtitleSize="text-[30px] lg:text-[48px]"
+        subtitleClass="font-semibold tracking-[-0.02em] text-white"
         backgroundImages={[
           "/assets/home-main-banner.png",
           "/assets/home-main-banner-2.jpg",

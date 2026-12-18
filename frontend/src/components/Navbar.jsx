@@ -16,7 +16,7 @@ export default function Navbar() {
       >
         <div className="mx-auto max-w-7xl px-5 lg:px-8 flex items-center justify-between h-20">
           <Link to="/" className="flex items-center gap-2 shrink-0">
-            <img src="/assets/konark-logo.png" alt="Konark Energy" className="h-14 md:h-16 w-auto" />
+            <img src="/assets/konark-logo.png" alt="Konark Energy" className="h-16 md:h-20 w-auto" />
           </Link>
 
           <nav className="hidden lg:flex items-center gap-1">

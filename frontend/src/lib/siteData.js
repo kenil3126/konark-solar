@@ -2,16 +2,6 @@ export const nav = [
   { label: "Home", to: "/" },
   { label: "About Us", to: "/about" },
   {
-    label: "Energy Storage",
-    to: "/energy-storage",
-    children: [
-      { label: "Electric Energy Storage", to: "/energy-storage/electric-energy-storage" },
-      { label: "Commercial & Industrial", to: "/energy-storage/industrial-commercial" },
-      { label: "Data Center Energy Storage", to: "/energy-storage/data-center-energy-storage" },
-      { label: "Sodium Battery Energy Storage", to: "/energy-storage/sodium-battery-energy-storage" },
-    ],
-  },
-  {
     label: "Solar Modules",
     to: "/solar-modules",
     children: [
@@ -19,6 +9,16 @@ export const nav = [
       { label: "P Type Module", to: "/solar-modules/p-type" },
       { label: "Made in USA", to: "/solar-modules/made-in-usa" },
       { label: "Residential Module", to: "/solar-modules/residential" },
+    ],
+  },
+  {
+    label: "Energy Storage",
+    to: "/energy-storage",
+    children: [
+      { label: "Electric Energy Storage", to: "/energy-storage/electric-energy-storage" },
+      { label: "Commercial & Industrial", to: "/energy-storage/industrial-commercial" },
+      { label: "Data Center Energy Storage", to: "/energy-storage/data-center-energy-storage" },
+      { label: "Sodium Battery Energy Storage", to: "/energy-storage/sodium-battery-energy-storage" },
     ],
   },
   {
