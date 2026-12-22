@@ -101,10 +101,10 @@ export default function Hero({
         >
           <h1
             aria-label={title}
-            className={`font-display ${titleSize} ${titleWeight} leading-[1.08] mb-7 tracking-[-0.02em]`}
+            className={`font-display ${titleSize} ${titleWeight} leading-[1.08] mb-7 max-w-full break-words tracking-[-0.02em]`}
           >
             {words.map((w, i) => (
-              <span key={i} className="whitespace-pre">
+              <span key={i}>
                 <span className="inline-block overflow-hidden align-bottom pb-1">
                   <motion.span
                     className="inline-block"

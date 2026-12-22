@@ -18,14 +18,14 @@ export default function WordReveal({ text, as = "h2", className = "" }) {
   return (
     <Tag
       aria-label={text}
-      className={className}
+      className={`${className} max-w-full break-words`}
       variants={container}
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, amount: 0.2 }}
     >
       {words.map((w, i) => (
-        <span key={i} className="whitespace-pre">
+        <span key={i}>
           <span aria-hidden="true" className="inline-block overflow-hidden align-bottom pb-[0.12em]">
             <motion.span className="inline-block" variants={word}>
               {w}
