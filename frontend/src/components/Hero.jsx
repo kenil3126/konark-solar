@@ -104,15 +104,18 @@ export default function Hero({
             className={`font-display ${titleSize} ${titleWeight} leading-[1.08] mb-7 tracking-[-0.02em]`}
           >
             {words.map((w, i) => (
-              <span key={i} className="inline-block overflow-hidden align-bottom pb-1 mr-[0.25em]">
-                <motion.span
-                  className="inline-block"
-                  initial={{ y: "110%" }}
-                  animate={{ y: 0 }}
-                  transition={{ duration: 0.8, delay: 0.1 + i * 0.05, ease: [0.22, 1, 0.36, 1] }}
-                >
-                  {w}
-                </motion.span>
+              <span key={i} className="whitespace-pre">
+                <span className="inline-block overflow-hidden align-bottom pb-1">
+                  <motion.span
+                    className="inline-block"
+                    initial={{ y: "110%" }}
+                    animate={{ y: 0 }}
+                    transition={{ duration: 0.8, delay: 0.1 + i * 0.05, ease: [0.22, 1, 0.36, 1] }}
+                  >
+                    {w}
+                  </motion.span>
+                </span>
+                {i < words.length - 1 ? " " : null}
               </span>
             ))}
           </h1>

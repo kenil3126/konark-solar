@@ -25,10 +25,13 @@ export default function WordReveal({ text, as = "h2", className = "" }) {
       viewport={{ once: true, amount: 0.2 }}
     >
       {words.map((w, i) => (
-        <span key={i} aria-hidden="true" className="inline-block overflow-hidden align-bottom pb-[0.12em] mr-[0.25em]">
-          <motion.span className="inline-block" variants={word}>
-            {w}
-          </motion.span>
+        <span key={i} className="whitespace-pre">
+          <span aria-hidden="true" className="inline-block overflow-hidden align-bottom pb-[0.12em]">
+            <motion.span className="inline-block" variants={word}>
+              {w}
+            </motion.span>
+          </span>
+          {i < words.length - 1 ? " " : null}
         </span>
       ))}
     </Tag>

@@ -29,8 +29,14 @@ const socialIcons = {
 
 const downloads = [
   { label: "Company profile", href: "/contact" },
-  { label: "Energy storage products specification sheets", href: "https://en.cospowers.com/download/index.html" },
-  { label: "Energy storage products e-brochures", href: "https://en.cospowers.com/download/brochure.html" },
+  {
+    label: "Energy storage products specification sheets",
+    href: "https://en.cospowers.com/web/upload/2026/08/14/17866905026658sl8jv.pdf",
+  },
+  {
+    label: "Energy storage products e-brochures",
+    href: "https://en.cospowers.com/web/upload/2026/09/03/178841977847288ekon.pdf",
+  },
   { label: "Battery cells specification sheets", href: "#" },
 ];
 
@@ -61,14 +67,20 @@ export default function Footer() {
               <ul className="space-y-2 text-sm">
                 {downloads.map((d) => (
                   <li key={d.label}>
-                    <a
-                      href={d.href}
-                      target={d.href.startsWith("/") ? undefined : "_blank"}
-                      rel={d.href.startsWith("/") ? undefined : "noreferrer"}
-                      className="hover:text-white"
-                    >
-                      {d.label}
-                    </a>
+                    {d.href.startsWith("/") ? (
+                      <Link to={d.href} className="hover:text-white">
+                        {d.label}
+                      </Link>
+                    ) : (
+                      <a
+                        href={d.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="hover:text-white"
+                      >
+                        {d.label}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>
