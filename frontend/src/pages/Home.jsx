@@ -50,7 +50,7 @@ export default function Home() {
 
       <Hero
         title="Powering the future with high-efficiency PV modules engineered for endurance"
-        subtitle="From residential rooftop to utility-scale projects, Konark delivers cutting-edge technology tailored for maximum yield."
+        subtitle="Rooftops, Konark delivers cutting-edge technology tailored for maximum yield."
         ctaLabel="Explore Solar Modules"
         ctaTo="/solar-modules/n-type"
         tone="light"
@@ -67,15 +67,15 @@ export default function Home() {
       <ProductStack
         items={[
           {
-            title: "Solar PV Modules",
-            copy: "High-efficiency monocrystalline solar modules featuring advanced TOPCon and bifacial technologies deliver exceptional performance, with efficiency exceeding 22–24%. Engineered for long-term reliability, they maximize energy generation and provide an ideal solution for large-scale solar installations.",
+            title: "Solar PV modules",
+            copy: "High-efficiency monocrystalline solar modules featuring advanced TOPCon and bifacial technologies deliver exceptional performance, with efficiencies of 22–24%. Engineered for long-term reliability, they maximize energy generation and provide an ideal solution for large-scale solar installations.",
             ctaLabel: "Know More",
             ctaTo: "/solar-modules/n-type",
             image: "/assets/home-solar-pv-sunset.png",
             imageAlt: "Solar PV modules reflecting the setting sun",
           },
           {
-            title: "Energy Storage Systems",
+            title: "Energy storage systems",
             copy: "Smart energy storage systems engineered to maximize efficiency and reliability through intelligent energy management. Featuring peak shaving, load balancing, backup power, and seamless renewable energy integration, these solutions ensure a stable and uninterrupted power supply.",
             ctaLabel: "Know More",
             ctaTo: "/energy-storage/electric-energy-storage",

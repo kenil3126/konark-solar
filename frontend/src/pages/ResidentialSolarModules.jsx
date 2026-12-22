@@ -17,15 +17,15 @@ export default function ResidentialSolarModules() {
     <>
       <Hero
         eyebrow="Solar Modules"
-        title="Residential Solar Modules"
+        title="Residential solar modules"
         subtitle="Specially designed modules for residential rooftops, combining aesthetics with high performance."
         tone="light"
         backgroundImage="/assets/hero-residential-solar-modules-bg.png"
       />
 
       <FeatureGridLight
-        title="Solar Panels Made for Roof Spaces"
-        intro="Konark Energy&rsquo;s Residential Solar Modules are designed to deliver maximum energy output in limited roof space, combining high efficiency with aesthetic appeal. Available in both N-Type and P-Type variants, these modules are optimized for modern homes and residential societies."
+        title="Solar panels made for roof spaces"
+        intro="Konark Energy&rsquo;s Residential Solar Modules are designed to deliver maximum energy output in limited roof space, combining high efficiency with aesthetic appeal. Available in both N-type and P-type variants, these modules are optimized for modern homes and residential societies."
         features={residentialFeatures}
       />
 
@@ -33,7 +33,7 @@ export default function ResidentialSolarModules() {
         title="Konark 440 W - 460 W"
         copy="Compact, high-efficiency modules designed for space-constrained installations such as rooftops and small commercial systems."
         points={[
-          "Module efficiency up to ~21–22%",
+          "Module efficiency of 22–24%",
           "Advanced TOPCon cell technology",
           "Excellent low-light performance",
           "Low temperature coefficient for higher yield",
@@ -41,7 +41,7 @@ export default function ResidentialSolarModules() {
           "Durable tempered glass and IP68 junction box",
         ]}
         image="/assets/residential-440-460w-module.png"
-        imageAlt="Konark 440W-460W Residential Solar Module"
+        imageAlt="Konark 440 W-460 W Residential Solar Module"
         tone="dark"
       />
 

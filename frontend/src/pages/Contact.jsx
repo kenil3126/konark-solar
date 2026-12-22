@@ -8,8 +8,8 @@ export default function Contact() {
   return (
     <>
       <Hero
-        eyebrow="Get In Touch"
-        title="Let's talk about your Energy Project"
+        eyebrow="Get in touch"
+        title="Let's talk about your energy project"
         subtitle="Tell us about your residential, commercial or utility-scale requirement — our team will follow up shortly."
         tone="dark"
         backgroundImage="/assets/hero-contact-solar-panels.png"
@@ -21,7 +21,7 @@ export default function Contact() {
         <div className="mx-auto max-w-5xl px-5 lg:px-8 relative">
           <Reveal>
             <div>
-              <p className="text-base lg:text-lg font-semibold tracking-wide text-forest-light mb-5">Contact Details</p>
+              <p className="text-base lg:text-lg font-semibold tracking-wide text-forest-light mb-5">Contact details</p>
               <WordReveal text="We'd love to hear from you" className="font-display text-3xl lg:text-6xl font-medium text-ink mb-12 tracking-[-0.02em]" />
 
               <div className="grid gap-0 md:grid-cols-3 border-t border-line">

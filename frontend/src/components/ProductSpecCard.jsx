@@ -119,7 +119,7 @@ export default function ProductSpecCard({
             <div className={imageShape ? "mb-6 inline-flex items-center gap-3" : "contents"}>
               {imageShape && <span className="h-px w-8 bg-sun" />}
               <p className={imageShape
-                ? "text-xs font-semibold uppercase tracking-[0.2em] text-forest-light sm:text-sm"
+                ? "text-xs font-semibold tracking-[0.2em] text-forest-light sm:text-sm"
                 : "mb-5 text-base font-semibold tracking-wide text-forest-light lg:text-lg"}
               >
                 {eyebrow}

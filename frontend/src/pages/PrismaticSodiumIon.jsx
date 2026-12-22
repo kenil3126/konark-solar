@@ -24,7 +24,7 @@ export default function PrismaticSodiumIon() {
     <>
       <Hero
         eyebrow="Battery Cells"
-        title="Prismatic Sodium Ion Cell"
+        title="Prismatic sodium-ion cell"
         tone="light"
         backgroundImage="/assets/hero-prismatic-sodium-ion-bg.png"
       />
@@ -55,15 +55,15 @@ export default function PrismaticSodiumIon() {
           slides={[
             {
               image: "/assets/prismatic-na-85ah-1.png",
-              alt: "Prismatic Sodium Ion Na+ Cell",
+              alt: "Prismatic sodium-ion Na+ Cell",
             },
             {
               image: "/assets/prismatic-na-85ah-2.png",
-              alt: "Prismatic Sodium Ion Na+ Cell",
+              alt: "Prismatic sodium-ion Na+ Cell",
             },
             {
               image: "/assets/prismatic-na-85ah-3.png",
-              alt: "Prismatic Sodium Ion Na+ Cell",
+              alt: "Prismatic sodium-ion Na+ Cell",
             },
           ]}
         />

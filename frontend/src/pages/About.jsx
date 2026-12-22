@@ -9,7 +9,7 @@ export default function About() {
     <>
       <Hero
         eyebrow="Konark Energy"
-        title="About Us"
+        title="About us"
         tone="light"
         backgroundImage="/assets/hero-about-us-solar-farm.png"
         greenTint

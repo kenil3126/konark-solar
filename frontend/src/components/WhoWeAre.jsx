@@ -6,8 +6,8 @@ export default function WhoWeAre() {
     <section className="relative py-24 lg:py-32 bg-paper">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 lg:grid-cols-12 lg:gap-16 lg:px-8">
         <div className="min-w-0 text-center lg:col-span-6">
-          <h2 className="mb-5 text-xl font-extrabold uppercase tracking-[0.16em] text-sun sm:text-2xl">
-            Who We Are
+          <h2 className="mb-5 text-xl font-extrabold tracking-[0.16em] text-sun sm:text-2xl">
+            Who we are
           </h2>
           <WordReveal
             as="h3"
@@ -19,8 +19,8 @@ export default function WhoWeAre() {
               Konark Energy is a leading provider of solar solutions, dedicated to offering
               innovative, sustainable and high-performance energy systems. Leveraging a strong
               global sourcing network and strategic partnerships, Konark supplies advanced Solar
-              Photovoltaic (PV) Modules and Battery Energy Storage Systems (BESS) to meet
-              residential, commercial, industrial and utility-scale applications.
+              Photovoltaic (PV) Modules and Battery Energy Storage Systems (BESS) for residential,
+              commercial, industrial and utility-scale applications.
             </p>
           </Reveal>
         </div>

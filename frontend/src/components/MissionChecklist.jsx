@@ -3,7 +3,7 @@ import Reveal from "./Reveal";
 import ImageReveal from "./ImageReveal";
 
 const points = [
-  "Deliver high-quality Solar and Energy Storage solutions",
+  "Deliver high-quality solar and energy storage solutions",
   "Build long-term partnerships with clients and stakeholders",
   "Promote Sustainable Energy adoption across industries",
   "Continuously innovate through technology and engineering",

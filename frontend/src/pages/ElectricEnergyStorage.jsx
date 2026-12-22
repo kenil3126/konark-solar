@@ -24,28 +24,28 @@ const storageSystems = [
   {
     number: "01",
     title: "PCS",
-    subtitle: "Power Conversion System",
-    description: "Converts DC and AC power for smooth grid and load connection.",
+    subtitle: "Power conversion system",
+    description: "Converts power between DC and AC for smooth grid and load connection.",
     icon: Zap,
   },
   {
     number: "02",
     title: "Batteries",
-    subtitle: "Energy Storage",
+    subtitle: "Energy storage",
     description: "High-performance battery technology at the heart of every system.",
     icon: BatteryCharging,
   },
   {
     number: "03",
     title: "BMS",
-    subtitle: "Battery Management",
+    subtitle: "Battery management",
     description: "Monitors and protects battery cells for safe, reliable operation.",
     icon: Cpu,
   },
   {
     number: "04",
     title: "EMS",
-    subtitle: "Energy Management",
+    subtitle: "Energy management",
     description: "Intelligently optimizes how energy is stored, dispatched and used.",
     icon: Gauge,
   },
@@ -55,7 +55,7 @@ export default function ElectricEnergyStorage() {
   return (
     <>
       <Hero
-        title="Electric Energy Storage Products"
+        title="Electric energy storage products"
         tone="light"
         backgroundImage="/assets/hero-electric-energy-storage-renewable.png"
         greenTint
@@ -65,9 +65,9 @@ export default function ElectricEnergyStorage() {
       <section className="relative overflow-hidden bg-paper py-16 lg:py-24">
         <div className="mx-auto grid max-w-[1600px] items-start gap-12 px-5 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:px-8 xl:px-10">
           <Reveal className="relative z-10">
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-forest/15 bg-paper-dim px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-forest">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-forest/15 bg-paper-dim px-4 py-2 text-xs font-semibold tracking-[0.16em] text-forest">
               <BatteryCharging size={16} aria-hidden="true" />
-              COSPOWERS Technology Partner
+              COSPOWERS technology partner
             </div>
             <h2 className="mb-6 max-w-xl font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               Reliable energy storage for a cleaner future.
@@ -109,8 +109,8 @@ export default function ElectricEnergyStorage() {
 
             <div className="relative mb-8 flex items-center justify-center gap-3 text-center sm:mb-10">
               <Activity size={17} className="text-sun" aria-hidden="true" />
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-forest sm:text-sm">
-                Integrated Energy Storage System
+              <p className="text-xs font-semibold tracking-[0.2em] text-forest sm:text-sm">
+                Integrated energy storage system
               </p>
             </div>
 
@@ -130,7 +130,7 @@ export default function ElectricEnergyStorage() {
                     <h3 className="font-display text-2xl font-semibold text-forest sm:text-3xl">
                       {title}
                     </h3>
-                    <p className="mt-2 min-h-10 text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-sun sm:text-xs">
+                    <p className="mt-2 min-h-10 text-[0.68rem] font-semibold tracking-[0.14em] text-sun sm:text-xs">
                       {subtitle}
                     </p>
                     <p className="mt-3 text-sm leading-relaxed text-slate sm:text-base">
@@ -153,10 +153,10 @@ export default function ElectricEnergyStorage() {
       </section>
 
       <ProductSpecCard
-        eyebrow="COSPOWERS Partnership"
-        title="Containerized Energy Storage Systems"
+        eyebrow="COSPOWERS partnership"
+        title="Containerized energy storage systems"
         copy="Utility-grade energy storage containers engineered for high round-trip efficiency, long cycle life and safe operation — built to promote ecological conservation and deliver clean energy across North America's power grids."
-        tags={["Energy Storage Batteries", "PCS", "BMS", "EMS", "System Integration"]}
+        tags={["Energy storage batteries", "PCS", "BMS", "EMS", "System integration"]}
         images={[
           "/assets/container-ess-1.png",
           "/assets/container-ess-2.png",

@@ -67,7 +67,7 @@ const missionPoints = [
     ),
   },
   {
-    text: "Deliver high-quality Solar and Energy Storage solutions",
+    text: "Deliver high-quality solar and energy storage solutions",
     icon: (
       <>
         <path d="M3 16l3-9h12l3 9z" />

@@ -1,35 +1,35 @@
 export const nav = [
   { label: "Home", to: "/" },
-  { label: "About Us", to: "/about" },
+  { label: "About us", to: "/about" },
   {
-    label: "Solar Modules",
+    label: "Solar modules",
     to: "/solar-modules",
     children: [
-      { label: "N Type Module", to: "/solar-modules/n-type" },
-      { label: "P Type Module", to: "/solar-modules/p-type" },
+      { label: "N-type module", to: "/solar-modules/n-type" },
+      { label: "P-type module", to: "/solar-modules/p-type" },
       { label: "Made in USA", to: "/solar-modules/made-in-usa" },
-      { label: "Residential Module", to: "/solar-modules/residential" },
+      { label: "Residential module", to: "/solar-modules/residential" },
     ],
   },
   {
-    label: "Energy Storage",
+    label: "Energy storage",
     to: "/energy-storage",
     children: [
-      { label: "Electric Energy Storage", to: "/energy-storage/electric-energy-storage" },
-      { label: "Commercial & Industrial", to: "/energy-storage/industrial-commercial" },
-      { label: "Data Center Energy Storage", to: "/energy-storage/data-center-energy-storage" },
-      { label: "Sodium Battery Energy Storage", to: "/energy-storage/sodium-battery-energy-storage" },
+      { label: "Electric energy storage", to: "/energy-storage/electric-energy-storage" },
+      { label: "Commercial & industrial", to: "/energy-storage/industrial-commercial" },
+      { label: "Data center energy storage", to: "/energy-storage/data-center-energy-storage" },
+      { label: "Sodium battery energy storage", to: "/energy-storage/sodium-battery-energy-storage" },
     ],
   },
   {
-    label: "Battery Cells",
+    label: "Battery cells",
     to: "/battery-cells",
     children: [
-      { label: "Prismatic Lithium Ion", to: "/battery-cells/prismatic-lithium-ion" },
-      { label: "Prismatic Sodium Ion", to: "/battery-cells/prismatic-sodium-ion" },
+      { label: "Prismatic lithium-ion", to: "/battery-cells/prismatic-lithium-ion" },
+      { label: "Prismatic sodium-ion", to: "/battery-cells/prismatic-sodium-ion" },
     ],
   },
-  { label: "Contact Us", to: "/contact" },
+  { label: "Contact us", to: "/contact" },
 ];
 
 export const company = {

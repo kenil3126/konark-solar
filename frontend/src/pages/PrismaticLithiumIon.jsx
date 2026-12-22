@@ -24,7 +24,7 @@ export default function PrismaticLithiumIon() {
     <>
       <Hero
         eyebrow="Battery Cells"
-        title="Prismatic Lithium Ion Cell"
+        title="Prismatic lithium-ion cell"
         tone="light"
         backgroundImage="/assets/hero-prismatic-lithium-ion-bg.png"
       />
@@ -34,7 +34,7 @@ export default function PrismaticLithiumIon() {
           <Reveal>
             <p className="text-lg text-ink-soft leading-relaxed">
               Konark Energy has partnered with <strong className="text-ink">Cospowers</strong> to
-              deliver advanced Prismatic Lithium Ion battery cell solutions for next-generation
+              deliver advanced prismatic lithium-ion battery cell solutions for next-generation
               energy storage applications. Leveraging Cospowers' expertise in high-performance
               lithium battery technologies and Konark's commitment to reliable clean energy
               solutions, this partnership aims to provide safer, longer-lasting and highly
@@ -52,15 +52,15 @@ export default function PrismaticLithiumIon() {
           slides={[
             {
               image: "/assets/prismatic-li-100ah-1.png",
-              alt: "Prismatic Lithium Ion LFP Cell",
+              alt: "Prismatic lithium-ion LFP Cell",
             },
             {
               image: "/assets/prismatic-li-100ah-2.png",
-              alt: "Prismatic Lithium Ion LFP Cell",
+              alt: "Prismatic lithium-ion LFP Cell",
             },
             {
               image: "/assets/prismatic-li-100ah-3.png",
-              alt: "Prismatic Lithium Ion LFP Cell",
+              alt: "Prismatic lithium-ion LFP Cell",
             },
           ]}
         />

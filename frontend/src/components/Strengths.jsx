@@ -12,7 +12,7 @@ const strengths = [
     ),
   },
   {
-    label: "Global OEM Partnerships",
+    label: "Global OEM partnerships",
     icon: (
       <>
         <circle cx="12" cy="12" r="9" />
@@ -21,7 +21,7 @@ const strengths = [
     ),
   },
   {
-    label: "Advanced Solar Technologies",
+    label: "Advanced solar technologies",
     icon: (
       <>
         <circle cx="12" cy="12" r="4" />
@@ -30,7 +30,7 @@ const strengths = [
     ),
   },
   {
-    label: "End-to-end Energy Storage Solutions",
+    label: "End-to-end energy storage solutions",
     icon: (
       <>
         <rect x="3" y="7" width="16" height="10" rx="2" />
@@ -39,7 +39,7 @@ const strengths = [
     ),
   },
   {
-    label: "Competitive Pricing with highest quality",
+    label: "Competitive pricing with the highest quality",
     icon: (
       <>
         <circle cx="12" cy="9" r="5" />

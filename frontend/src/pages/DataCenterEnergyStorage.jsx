@@ -25,7 +25,7 @@ export default function DataCenterEnergyStorage() {
     <>
       <Hero
         eyebrow="Energy Storage"
-        title="Data Center Energy Storage"
+        title="Data center energy storage"
         tone="light"
         backgroundImage="/assets/hero-data-center-server-room.png"
         greenTint
@@ -36,8 +36,8 @@ export default function DataCenterEnergyStorage() {
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:gap-20 lg:px-8">
           <Reveal>
             <div className="max-w-xl">
-              <p className="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-forest-light sm:text-sm">
-                COSPOWERS Partnership
+              <p className="mb-5 text-xs font-semibold tracking-[0.2em] text-forest-light sm:text-sm">
+                COSPOWERS partnership
               </p>
               <p className="border-t border-line pt-6 text-lg leading-relaxed text-ink-soft lg:text-xl">
                 Konark works with "<strong className="text-ink">COSPOWERS</strong>", a global
@@ -64,11 +64,11 @@ export default function DataCenterEnergyStorage() {
       </section>
 
       <ProductSpecCard
-        eyebrow="COSPOWERS Partnership"
-        title="Outdoor Cabinet Energy Storage for Data Centers"
+        eyebrow="COSPOWERS partnership"
+        title="Outdoor cabinet energy storage for data centers"
         copy="Weatherproof outdoor energy storage cabinets deployed alongside server racks — delivering flexible 5 minute to 60 minute+ backup runtimes."
         stat="5–60min+"
-        statLabel="Backup Runtime"
+        statLabel="Backup runtime"
         images={[
           "/assets/data-center-cabinet-1.png",
           "/assets/data-center-cabinet-2.png",

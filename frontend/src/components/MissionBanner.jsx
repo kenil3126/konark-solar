@@ -16,13 +16,13 @@ export default function MissionBanner() {
         </div>
         <div className="mx-auto max-w-2xl text-center">
           <div className="mb-6">
-            <h2 className="text-lg font-bold uppercase tracking-[0.18em] text-sun-light sm:text-xl">
+            <h2 className="text-lg font-bold tracking-[0.18em] text-sun-light sm:text-xl">
               Our Mission
             </h2>
           </div>
           <WordReveal
             as="p"
-            text="To accelerate the transition to clean energy by engineering excellence, focusing on customer needs, and delivering reliable technology."
+            text="To accelerate the transition to clean energy through engineering excellence, a focus on customer needs and reliable technology."
             className="font-display text-xl font-medium leading-[1.35] tracking-[-0.01em] sm:text-2xl lg:text-3xl xl:text-4xl"
           />
         </div>

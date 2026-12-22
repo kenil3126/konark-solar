@@ -31,7 +31,7 @@ export default function Navbar() {
                   to={item.to}
                   onClick={() => setOpenChild(null)}
                   className={({ isActive }) =>
-                    `group relative flex items-center gap-1 px-4 h-20 text-[12px] font-semibold tracking-[0.08em] uppercase ${
+                    `group relative flex items-center gap-1 px-4 h-20 text-[14px] font-semibold tracking-[0.08em] ${
                       isActive ? "text-ink" : "text-ink-soft hover:text-ink"
                     }`
                   }
@@ -122,7 +122,7 @@ export default function Navbar() {
               {nav.map((item) => (
                 <div key={item.label} className="border-b border-line/70 last:border-0">
                   <button
-                    className="w-full flex items-center justify-between py-3 text-sm font-semibold uppercase tracking-wide text-ink"
+                    className="w-full flex items-center justify-between py-3 text-sm font-semibold tracking-wide text-ink"
                     onClick={() =>
                       item.children
                         ? setOpenChild(openChild === item.label ? null : item.label)

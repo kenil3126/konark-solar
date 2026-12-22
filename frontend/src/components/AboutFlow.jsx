@@ -11,7 +11,7 @@ export default function AboutFlow() {
             energy generation, storage, and consumption.
           </p>
           <p className="ae-p2">
-            We specialize in manufacturing high-performance PV modules and developing advanced
+            We specialize in delivering high-performance PV modules and developing advanced
             Battery Energy Storage Systems (BESS), delivering integrated solutions that combine
             efficiency, reliability, and sustainability.
           </p>

@@ -17,24 +17,24 @@ export default function MadeInUsaSolarModules() {
     <>
       <Hero
         eyebrow="Solar Modules"
-        title="Made in USA Solar Modules"
+        title="Made in USA solar modules"
         subtitle="Premium-quality modules manufactured in the USA, ensuring compliance with international quality standards and supply chain reliability as well as high domestic content to comply with ITC Tax Credit requirements."
         tone="light"
         backgroundImage="/assets/hero-made-in-usa-solar-modules-bg.png"
       />
 
       <FeatureGridLight
-        title="Solar Panels Made in the USA"
+        title="Solar panels made in the USA"
         intro="Konark Energy offers premium Made in USA Solar Modules, manufactured under stringent quality standards and compliant with global certification requirements. These modules are ideal for projects requiring high reliability, regulatory compliance and supply chain assurance."
         features={usaFeatures}
       />
 
       <SpecTierCard
-        title="Made in USA Solar Modules"
-        copy="High-efficiency Mono and N-Type modules manufactured in the United States with advanced automation and quality control."
+        title="Made in USA solar modules"
+        copy="High-efficiency Mono and N-type modules manufactured in the United States with advanced automation and quality control."
         points={[
           "Manufactured under strict US quality standards",
-          "High module efficiency (>21–23%)",
+          "High module efficiency of 22–24%",
           "Enhanced durability and long lifecycle",
           "Compliance with global certifications (UL, IEC, CE)",
           "Ideal for export-driven and government projects",

@@ -25,7 +25,7 @@ export default function SodiumBatteryEnergyStorage() {
     <>
       <Hero
         eyebrow="Energy Storage"
-        title="Sodium Battery Energy Storage"
+        title="Sodium battery energy storage"
         tone="light"
         backgroundImage="/assets/hero-sodium-battery-solar-farm.png"
         greenTint
@@ -36,8 +36,8 @@ export default function SodiumBatteryEnergyStorage() {
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:gap-20 lg:px-8">
           <Reveal>
             <div className="max-w-xl">
-              <p className="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-forest-light sm:text-sm">
-                COSPOWERS Partnership
+              <p className="mb-5 text-xs font-semibold tracking-[0.2em] text-forest-light sm:text-sm">
+                COSPOWERS partnership
               </p>
               <p className="border-t border-line pt-6 text-lg leading-relaxed text-ink-soft lg:text-xl">
                 Konark expands its energy storage portfolio through its partnership with{" "}
@@ -67,11 +67,11 @@ export default function SodiumBatteryEnergyStorage() {
       </section>
 
       <ProductSpecCard
-        eyebrow="COSPOWERS Partnership"
-        title="Power-Sodium & Smart Sodium Storage Systems"
+        eyebrow="COSPOWERS partnership"
+        title="Power-Sodium & smart sodium storage systems"
         copy="Next-generation sodium-ion energy storage systems offering a safer, more resource-abundant chemistry — deployed across Power-Sodium, Smart Sodium and Industrial & Commercial Sodium configurations for flexible, multi-scenario projects."
         stat="Na⁺"
-        statLabel="Sodium-Ion Chemistry"
+        statLabel="Sodium-ion chemistry"
         images={[
           "/assets/sodium-battery-1.png",
           "/assets/sodium-battery-2.png",

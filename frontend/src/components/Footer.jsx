@@ -28,10 +28,10 @@ const socialIcons = {
 };
 
 const downloads = [
-  { label: "Company Profile", href: "#" },
-  { label: "Energy Storage Products Specification Sheets", href: "https://en.cospowers.com/download/index.html" },
-  { label: "Energy Storage Products E-brochures", href: "https://en.cospowers.com/download/brochure.html" },
-  { label: "Battery Cells Specification Sheets", href: "#" },
+  { label: "Company profile", href: "/contact" },
+  { label: "Energy storage products specification sheets", href: "https://en.cospowers.com/download/index.html" },
+  { label: "Energy storage products e-brochures", href: "https://en.cospowers.com/download/brochure.html" },
+  { label: "Battery cells specification sheets", href: "#" },
 ];
 
 export default function Footer() {
@@ -41,7 +41,7 @@ export default function Footer() {
         <Reveal>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
             <div>
-              <h5 className="text-base lg:text-lg font-semibold tracking-wide text-sun-light mb-4 pb-3 border-b border-white/15">Main Office</h5>
+              <h5 className="text-base lg:text-lg font-semibold tracking-wide text-sun-light mb-4 pb-3 border-b border-white/15">Main office</h5>
               <p className="text-sm leading-relaxed">{company.address}</p>
             </div>
             <div>
@@ -61,7 +61,12 @@ export default function Footer() {
               <ul className="space-y-2 text-sm">
                 {downloads.map((d) => (
                   <li key={d.label}>
-                    <a href={d.href} target="_blank" rel="noreferrer" className="hover:text-white">
+                    <a
+                      href={d.href}
+                      target={d.href.startsWith("/") ? undefined : "_blank"}
+                      rel={d.href.startsWith("/") ? undefined : "noreferrer"}
+                      className="hover:text-white"
+                    >
                       {d.label}
                     </a>
                   </li>

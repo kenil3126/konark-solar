@@ -21,9 +21,9 @@ const certs = [
 ];
 
 const solutionHighlights = [
-  { label: "Industrial &\nCommercial Use", icon: Factory },
-  { label: "All-Scenario\nProducts", icon: Boxes },
-  { label: "One-Stop\nSolutions", icon: Settings2 },
+  { label: "Industrial &\ncommercial use", icon: Factory },
+  { label: "All-scenario\nproducts", icon: Boxes },
+  { label: "One-stop\nsolutions", icon: Settings2 },
   { label: "Global", icon: Globe2 },
 ];
 
@@ -32,7 +32,7 @@ export default function IndustrialCommercial() {
     <>
       <Hero
         eyebrow="Energy Storage"
-        title="Commercial & Industrial Products"
+        title="Commercial & industrial products"
         tone="light"
         backgroundImage="/assets/hero-industrial-commercial-rooftop-solar.png"
         greenTint
@@ -75,7 +75,7 @@ export default function IndustrialCommercial() {
                   <div className="mb-3 grid h-12 w-12 place-items-center rounded-2xl border border-forest/15 bg-white text-forest shadow-sm transition-all duration-300 group-hover:-translate-y-1 group-hover:border-sun/40 group-hover:bg-[#fff7ef] group-hover:text-sun sm:h-14 sm:w-14">
                     <Icon size={25} strokeWidth={1.8} aria-hidden="true" />
                   </div>
-                  <p className="whitespace-pre-line text-[0.65rem] font-semibold uppercase leading-snug tracking-[0.12em] text-forest sm:text-xs">
+                  <p className="whitespace-pre-line text-[0.65rem] font-semibold leading-snug tracking-[0.12em] text-forest sm:text-xs">
                     {label}
                   </p>
                   <span className="mt-2 h-0.5 w-8 rounded-full bg-gradient-to-r from-sun to-forest" />
@@ -87,11 +87,11 @@ export default function IndustrialCommercial() {
       </section>
 
       <ProductSpecCard
-        eyebrow="COSPOWERS Partnership"
-        title="Commercial & Industrial Energy Storage Cabinets"
+        eyebrow="COSPOWERS partnership"
+        title="Commercial & industrial energy storage cabinets"
         copy="Compact, weatherproof storage cabinets engineered for on-site deployment at commercial and industrial facilities — enabling peak shaving, demand charge reduction and backup power with a small footprint."
-        stat="250KW / 446KWh"
-        statLabel="Power / Capacity"
+        stat="250 KW / 446 KWh"
+        statLabel="Power / capacity"
         images={[
           "/assets/industrial-commercial-cabinet-1.png",
           "/assets/industrial-commercial-cabinet-2.png",

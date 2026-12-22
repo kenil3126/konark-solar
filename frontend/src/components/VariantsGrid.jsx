@@ -3,7 +3,7 @@ import WordReveal from "./WordReveal";
 
 const bgColors = ["bg-white"];
 
-export default function VariantsGrid({ title = "Our N-type Variants", image, items }) {
+export default function VariantsGrid({ title = "Our N-type variants", image, items }) {
   return (
     <section className="py-20 lg:py-24 bg-paper-dim">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
