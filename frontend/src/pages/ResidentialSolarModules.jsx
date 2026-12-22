@@ -33,7 +33,7 @@ export default function ResidentialSolarModules() {
         title="Konark 440 W - 460 W"
         copy="Compact, high-efficiency modules designed for space-constrained installations such as rooftops and small commercial systems."
         points={[
-          "Module efficiency of 22–24%",
+          "Module efficiency of 22 — 24%",
           "Advanced TOPCon cell technology",
           "Excellent low-light performance",
           "Low temperature coefficient for higher yield",

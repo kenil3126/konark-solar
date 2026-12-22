@@ -68,7 +68,7 @@ export default function Home() {
         items={[
           {
             title: "Solar PV modules",
-            copy: "High-efficiency monocrystalline solar modules featuring advanced TOPCon and bifacial technologies deliver exceptional performance, with efficiencies of 22–24%. Engineered for long-term reliability, they maximize energy generation and provide an ideal solution for large-scale solar installations.",
+            copy: "High-efficiency monocrystalline solar modules featuring advanced TOPCon and bifacial technologies deliver exceptional performance, with efficiencies of 22 — 24%. Engineered for long-term reliability, they maximize energy generation and provide an ideal solution for large-scale solar installations.",
             ctaLabel: "Know More",
             ctaTo: "/solar-modules/n-type",
             image: "/assets/home-solar-pv-sunset.png",

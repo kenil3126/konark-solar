@@ -35,7 +35,7 @@ export default function PTypeSolarModules() {
         points={[
           "Power output around 550 Wp",
           "Mature Mono PERC technology",
-          "Module efficiency of 22–24%",
+          "Module efficiency of 22 — 24%",
           "Strong mechanical load resistance",
           "Stable long-term performance",
           "Cost-effective solution for large projects",

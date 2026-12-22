@@ -67,7 +67,7 @@ export default function DataCenterEnergyStorage() {
         eyebrow="COSPOWERS partnership"
         title="Outdoor cabinet energy storage for data centers"
         copy="Weatherproof outdoor energy storage cabinets deployed alongside server racks — delivering flexible 5 minute to 60 minute+ backup runtimes."
-        stat="5–60min+"
+        stat="5 — 60min+"
         statLabel="Backup runtime"
         images={[
           "/assets/data-center-cabinet-1.png",

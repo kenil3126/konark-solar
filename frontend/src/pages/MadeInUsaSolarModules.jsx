@@ -34,7 +34,7 @@ export default function MadeInUsaSolarModules() {
         copy="High-efficiency Mono and N-type modules manufactured in the United States with advanced automation and quality control."
         points={[
           "Manufactured under strict US quality standards",
-          "High module efficiency of 22–24%",
+          "High module efficiency of 22 — 24%",
           "Enhanced durability and long lifecycle",
           "Compliance with global certifications (UL, IEC, CE)",
           "Ideal for export-driven and government projects",

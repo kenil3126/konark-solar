@@ -8,10 +8,10 @@ import Certifications from "../components/Certifications";
 
 const efficiencyFeatures = [
   { icon: Zap, label: "Maximized energy gains with bifacial N-type module" },
-  { icon: Gauge, label: "Module efficiency of 22–24%" },
+  { icon: Gauge, label: "Module efficiency of 22 — 24%" },
   { icon: CloudSun, label: "Superior low-light performance" },
   { icon: BadgeCheck, label: "Improved reliability & durability" },
-  { icon: TrendingDown, label: "Low annual degradation of 0.40–0.45%" },
+  { icon: TrendingDown, label: "Low annual degradation of 0.40 — 0.45%" },
   { icon: Thermometer, label: "Best-in-class thermal coefficients" },
 ];
 
@@ -29,7 +29,7 @@ export default function NTypeSolarModules() {
 
       <FeatureGridLight
         title="N-type modules: advancing efficiency"
-        intro='Konark Energy&rsquo;s N-type Solar Modules are the most advanced generation of photovoltaic technology, engineered using TOPCon cell architecture for superior efficiency, enhanced durability and higher long-term energy yield. These modules are designed to outperform conventional technologies with lower degradation, higher bifacial gain and excellent low-light performance, making them ideal for high-performance solar installations. N-type TOPCon modules today deliver efficiencies of 22–24% and power outputs exceeding 700 W in advanced configurations.'
+        intro='Konark Energy&rsquo;s N-type Solar Modules are the most advanced generation of photovoltaic technology, engineered using TOPCon cell architecture for superior efficiency, enhanced durability and higher long-term energy yield. These modules are designed to outperform conventional technologies with lower degradation, higher bifacial gain and excellent low-light performance, making them ideal for high-performance solar installations. N-type TOPCon modules today deliver efficiencies of 22 — 24% and power outputs exceeding 700 W in advanced configurations.'
         features={efficiencyFeatures}
       />
 
@@ -47,7 +47,7 @@ export default function NTypeSolarModules() {
         title="Konark 580 W - 595 W"
         copy="Compact, high-efficiency modules designed for space-constrained installations such as rooftops and small commercial systems."
         points={[
-          "Module efficiency of 22–24%",
+          "Module efficiency of 22 — 24%",
           "16BB HALF-CELL N-type TOPCon Bifacial Double Glass Monocrystalline PV Module",
           "PID resistance ensured through strict quality control",
           "Up to 25% additional power gain from back side",
@@ -63,7 +63,7 @@ export default function NTypeSolarModules() {
         title="Konark 600 W - 635 W"
         copy="High-output bifacial modules designed for Commercial and Industrial applications, offering superior energy yield and efficiency."
         points={[
-          "Efficiency of 22–24%",
+          "Efficiency of 22 — 24%",
           "Bifacial technology with up to 25% rear-side gain",
           "Dual-glass construction for durability",
           "144 half-cell design with 16BB technology",
@@ -80,7 +80,7 @@ export default function NTypeSolarModules() {
         title="Konark 645 W - 670 W"
         copy="Ultra-high efficiency modules engineered for large-scale installations requiring maximum output per panel."
         points={[
-          "Module efficiency of 22–24%",
+          "Module efficiency of 22 — 24%",
           "High power density for reduced BOS costs",
           "Bifacial gain for higher energy yield",
           "Improved temperature coefficient (−0.29%/°C)",
